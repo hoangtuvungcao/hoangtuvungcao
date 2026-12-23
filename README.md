@@ -148,6 +148,8 @@ doctrine:
 
 ## Featured Projects
 
+**[NovaWAF](https://novawaf.tech/)** — chống DDoS và WAF cho website Việt Nam.
+
 <div align="center">
 <table>
 <tr>
